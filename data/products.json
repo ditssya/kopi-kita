@@ -1,0 +1,152 @@
+[
+  {
+    "id": "KK-001",
+    "name": "Americano",
+    "category": "Coffee Based",
+    "price": 18000,
+    "description": "Espresso double shot yang dipadukan dengan air panas atau dingin, menghasilkan rasa kopi yang bersih dan menyegarkan.",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80",
+    "stock": 15,
+    "available": true
+  },
+  {
+    "id": "KK-002",
+    "name": "Cafe Latte",
+    "category": "Coffee Based",
+    "price": 22000,
+    "description": "Perpaduan lembut antara espresso pilihan dan susu segar steamed dengan lapisan microfoam tipis.",
+    "image": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=80",
+    "stock": 12,
+    "available": true
+  },
+  {
+    "id": "KK-003",
+    "name": "Cappuccino",
+    "category": "Coffee Based",
+    "price": 22000,
+    "description": "Keseimbangan klasik antara espresso, susu hangat, dan foam susu yang tebal serta creamy.",
+    "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80",
+    "stock": 8,
+    "available": true
+  },
+  {
+    "id": "KK-004",
+    "name": "Espresso",
+    "category": "Coffee Based",
+    "price": 15000,
+    "description": "Ekstraksi kopi murni dengan crema keemasan, aroma intens, dan karakter rasa yang kuat.",
+    "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=800&q=80",
+    "stock": 20,
+    "available": true
+  },
+  {
+    "id": "KK-005",
+    "name": "Mocha",
+    "category": "Coffee Based",
+    "price": 24000,
+    "description": "Kombinasi harmonis antara espresso, cokelat premium, dan susu segar yang manis dan hangat.",
+    "image": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=800&q=80",
+    "stock": 0,
+    "available": false
+  },
+  {
+    "id": "KK-006",
+    "name": "Matcha Latte",
+    "category": "Non-Coffee",
+    "price": 24000,
+    "description": "Bubuk matcha autentik yang dikocok lembut bersama susu segar, memberikan rasa earthy dan menenangkan.",
+    "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80",
+    "stock": 10,
+    "available": true
+  },
+  {
+    "id": "KK-007",
+    "name": "Chocolate",
+    "category": "Non-Coffee",
+    "price": 22000,
+    "description": "Minuman cokelat pekat dan creamy yang cocok dinikmati kapan saja untuk mengembalikan semangat.",
+    "image": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=800&q=80",
+    "stock": 14,
+    "available": true
+  },
+  {
+    "id": "KK-008",
+    "name": "Red Velvet",
+    "category": "Non-Coffee",
+    "price": 23000,
+    "description": "Minuman red velvet lembut dengan sentuhan rasa kakao dan vanila yang manis serta elegan.",
+    "image": "https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=800&q=80",
+    "stock": 6,
+    "available": true
+  },
+  {
+    "id": "KK-009",
+    "name": "Taro",
+    "category": "Non-Coffee",
+    "price": 23000,
+    "description": "Rasa talas yang unik, gurih, dan creamy berpadu sempurna dengan susu segar dingin atau hangat.",
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80",
+    "stock": 9,
+    "available": true
+  },
+  {
+    "id": "KK-010",
+    "name": "Kopi Kita Signature",
+    "category": "Signature Drinks",
+    "price": 25000,
+    "description": "Racikan spesial Kopi Kita dengan espresso house blend, krim lembut, dan sentuhan karamel rahasia.",
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80",
+    "stock": 18,
+    "available": true
+  },
+  {
+    "id": "KK-011",
+    "name": "Caramel Coffee",
+    "category": "Signature Drinks",
+    "price": 24000,
+    "description": "Perpaduan espresso, susu segar, dan saus karamel manis yang memberikan sensasi rasa kaya.",
+    "image": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=800&q=80",
+    "stock": 7,
+    "available": true
+  },
+  {
+    "id": "KK-012",
+    "name": "Aren Latte",
+    "category": "Signature Drinks",
+    "price": 22000,
+    "description": "Favorit pelanggan: espresso, susu segar, dan gula aren asli Nusantara dengan aroma karamel alami.",
+    "image": "https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=800&q=80",
+    "stock": 25,
+    "available": true
+  },
+  {
+    "id": "KK-013",
+    "name": "Croissant",
+    "category": "Food & Pastry",
+    "price": 20000,
+    "description": "Pastry renyah berlapis-lapis dengan aroma butter yang harum, ideal sebagai teman minum kopi.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80",
+    "stock": 10,
+    "available": true
+  },
+  {
+    "id": "KK-014",
+    "name": "Brownies",
+    "category": "Food & Pastry",
+    "price": 22000,
+    "description": "Fudgy chocolate brownies dengan tekstur lembut di dalam dan sedikit renyah di bagian atas.",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80",
+    "stock": 0,
+    "available": false
+  },
+  {
+    "id": "KK-015",
+    "name": "Cookies",
+    "category": "Food & Pastry",
+    "price": 16000,
+    "description": "Soft-baked chocolate chip cookies yang manis dan renyah di pinggirnya, dibuat segar setiap hari.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80",
+    "stock": 16,
+    "available": true
+  }
+]

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kopi Kita — A Better Moment, One Cup at a Time</title>
+  <meta name="description" content="Kopi Kita adalah coffee shop modern yang menyediakan pilihan kopi, non-kopi, dan pastry dengan pemesanan praktis via WhatsApp.">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- 1. NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="#home" class="navbar-logo">Kopi<span>Kita</span></a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+      >
+        &#9776;
+      </button>
+
+      <nav aria-label="Navigasi utama">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="section-subtitle">Modern Coffee Experience</span>
+          <h1>A Better Moment, One Cup at a Time.</h1>
+          <p>Discover your favorite coffee and enjoy every moment with Kopi Kita.</p>
+          <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+        </div>
+        <div class="hero-image-wrapper">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80"
+            alt="Secangkir kopi hangat di atas meja kayu bernuansa earth tone"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section id="about" class="about">
+      <div class="container about-content">
+        <span class="section-subtitle">Tentang Kami</span>
+        <h2>More Than Just a Cup of Coffee.</h2>
+        <p>
+          Kopi Kita hadir sebagai ruang nyaman bagi pelajar, mahasiswa, dan pekerja muda untuk menikmati
+          berbagai pilihan minuman kopi maupun non-kopi berkualitas dengan harga terjangkau. Baik untuk menemani
+          aktivitas belajar, bekerja, maupun bersantai, setiap cangkir kami racik untuk menciptakan momen terbaik Anda.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. PRODUCT CATALOG, SEARCH & FILTER -->
+    <section id="menu" class="catalog">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Katalog Produk</span>
+          <h2>Our Menu</h2>
+          <span class="demo-notice">Data Demo — Harga &amp; stok merupakan simulasi</span>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="controls-bar" role="region" aria-label="Pencarian dan filter menu">
+          <div class="control-group">
+            <input
+              type="search"
+              id="search-input"
+              class="control-input"
+              placeholder="Cari nama produk..."
+              aria-label="Cari nama produk"
+            >
+          </div>
+
+          <div class="control-group">
+            <select id="category-filter" class="control-select" aria-label="Filter kategori produk">
+              <option value="all">Semua Kategori</option>
+              <option value="Coffee Based">Coffee Based</option>
+              <option value="Non-Coffee">Non-Coffee</option>
+              <option value="Signature Drinks">Signature Drinks</option>
+              <option value="Food & Pastry">Food &amp; Pastry</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <select id="price-filter" class="control-select" aria-label="Filter rentang harga">
+              <option value="all">Semua Harga</option>
+              <option value="under-20k">Di bawah Rp20.000</option>
+              <option value="20k-23k">Rp20.000 – Rp23.000</option>
+              <option value="above-23k">Di atas Rp23.000</option>
+            </select>
+          </div>
+
+          <button type="button" id="reset-filter-btn" class="btn btn-secondary">
+            Tampilkan Semua
+          </button>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loading-state" class="state-box">
+          <h3>Memuat Menu...</h3>
+          <p>Mohon tunggu sebentar, kami sedang menyiapkan daftar minuman terbaik untuk Anda.</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="error-state" class="state-box hidden">
+          <h3>Gagal Memuat Menu</h3>
+          <p>Terjadi kendala saat mengambil data produk. Silakan periksa koneksi atau coba lagi.</p>
+          <button type="button" id="retry-btn" class="btn btn-primary">Coba Lagi</button>
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="state-box hidden">
+          <h3>Produk Tidak Ditemukan</h3>
+          <p>Maaf, tidak ada produk yang sesuai dengan pencarian atau filter Anda.</p>
+          <button type="button" id="empty-reset-btn" class="btn btn-secondary">Reset Filter</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="product-grid hidden"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. FOOTER -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Kopi Kita</h3>
+          <p>A Better Moment, One Cup at a Time.</p>
+        </div>
+
+        <div>
+          <h4>Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Kontak &amp; Jam Buka</h4>
+          <p>Jl. Kopi Nusantara No. 12</p>
+          <p>Senin – Minggu: 08.00 – 22.00 WIB</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Kopi Kita. Mini Portofolio Studi Kasus DSF.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modular JavaScript -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
